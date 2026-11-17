@@ -66,9 +66,9 @@ Gosto de projetos onde o "sistema de gestão" não é genérico — controle de 
   - *Stack:* Django, HTMX, SQLite, UV.
 
 ### 📈 Engenharia de Dados & Analytics
-- **[Olist E-commerce ETL](link-do-repositorio)**: Pipeline de dados analisando o funil de vendas do e-commerce Olist. Construído para extrair, transformar (arquivos CSV multifonte para formato otimizado Parquet) e carregar dados visando alimentar dashboards interativos.
+- **[Olist E-commerce ETL](https://github.com/guilhptg/AnaliseFunilDeVendas)**: Pipeline de dados analisando o funil de vendas do e-commerce Olist. Construído para extrair, transformar (arquivos CSV multifonte para formato otimizado Parquet) e carregar dados visando alimentar dashboards interativos.
   - *Stack:* Python, Pandas, Looker Studio.
-- **[Contract Analytics Dashboard](link-do-repositorio)**: Web app interativo focado na visualização gráfica de contratos e KPIs de negócios de forma dinâmica.
+- **[Contract Analytics Dashboard](https://github.com/guilhptg/contracts_management_dash)**: Web app interativo focado na visualização gráfica de contratos e KPIs de negócios de forma dinâmica.
   - *Stack:* Streamlit, SQLAlchemy, SQLite, Pandas.
 
 ---
