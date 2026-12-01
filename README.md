@@ -141,8 +141,12 @@ Web app para **visualização dinâmica de contratos** e indicadores de negócio
 <br>
 
 ## 🤖 Desenvolvimento Assistido por IA
-Workflow moderno de engenharia de software focado em produtividade:
-- Integração ativa de **Claude Code CLI**, **GitHub Copilot** e **Servidores MCP (Model Context Protocol)** no terminal para otimização de arquitetura, design de APIs e agilidade no gerenciamento de pacotes (como a ferramenta `uv`).
+
+Fluxo moderno de engenharia de software, focado em produtividade e qualidade:
+ 
+- **Claude Code CLI** e **GitHub Copilot** no dia a dia para arquitetura, design de APIs, refatoração e revisão de código.
+- **Servidores MCP (Model Context Protocol)** integrados ao terminal para ampliar o contexto das ferramentas.
+- **uv** para gestão rápida e reprodutível de pacotes e ambientes Python.
 
 ---
 
@@ -152,6 +156,7 @@ Workflow moderno de engenharia de software focado em produtividade:
 
 Quando não estou desenhando arquitetura de software ou estruturando dados. Formado em **Análise e Desenvolvimento de Sistemas (UDF)**, aprofundando em back-end, engenharia de dados e boas práticas.
 
+<!--
 <br>
 
 ## Git Stats
@@ -161,6 +166,7 @@ Quando não estou desenhando arquitetura de software ou estruturando dados. Form
 
 </div>
 
+-->
 
 <br>
 
