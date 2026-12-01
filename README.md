@@ -18,7 +18,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou o **Guilherme**, 28 anos, de **Brasília/DF**, cursando **Análise e Desenvolvimento de Sistemas na UDF**. Atuo na intersecção entre **Desenvolvimento Back-end** e **Engenharia de Dados**:
+Sou o **Guilherme**, 28 anos, de **Brasília/DF**, formado em **Análise e Desenvolvimento de Sistemas na UDF**. Atuo na intersecção entre **Desenvolvimento Back-end** e **Engenharia de Dados**:
 
 - 🧩 **Back-end:** construo **APIs** e **sistemas de gestão (ERP)** que sustentam regra de negócio de verdade: controle de acesso, PDV, faturamento, biblioteca acadêmica. Cada um com suas próprias regras chatas de resolver.
 - 📊 **Dados:** monto **pipelines ETL** e **dashboards** que transformam CSVs desorganizados em informação que alguém usa para decidir.
@@ -107,20 +107,21 @@ Foco em **modelagem de domínio** e **integrações para faturamento automatizad
 
 ---
 
-#### [Gestão Biblioteca](https://github.com/guilhptg/gestao_biblioteca)
+#### 📚 [Gestão Biblioteca](https://github.com/guilhptg/gestao_biblioteca)
 > **Sistema de biblioteca acadêmica**
 
 Administração de **empréstimos** e **usuários** (alunos e professores), com interface server-rendered reativa.
 
 - **Palavras-chave:** `CRUD` · `Regras de Empréstimo` · `Perfis de Usuário` · `Server-rendered` · `Hypermedia`
 - **Stack:** ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=green) ![HTMX](https://img.shields.io/badge/HTMX-336699?style=flat-square&logo=htmx&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white)
+
 ---
 
 <br>
 
 ### 📈 Engenharia de Dados & Analytics
 
-#### [Olist E-commerce ETL](https://github.com/guilhptg/AnaliseFunilDeVendas)
+#### 🛒 [Olist E-commerce ETL](https://github.com/guilhptg/AnaliseFunilDeVendas)
 > **Pipeline ETL e análise do funil de vendas**
 
 Extrai **CSVs multifonte**, transforma e converte para **Parquet** e carrega os dados para alimentar **dashboards interativos**.
@@ -130,13 +131,23 @@ Extrai **CSVs multifonte**, transforma e converte para **Parquet** e carrega os 
 
 ---
 
-#### [Contract Analytics Dashboard](https://github.com/guilhptg/contracts_management_dash)
+#### 📑 [Contract Analytics Dashboard](https://github.com/guilhptg/contracts_management_dash)
 > **Dashboard interativo de contratos e KPIs**
 
 Web app para **visualização dinâmica de contratos** e indicadores de negócio.
 
 - **Palavras-chave:** `Dashboard` · `KPIs` · `Data Visualization` · `Analytics` · `ORM`
 - **Stack:** ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+---
+
+#### 🛒 [SuperMarket Sales Dashboard](https://github.com/guilhptg/SuperMarketDash)
+> **Dashboard de BI para análise de vendas de varejo** · [🔗 Demo online](https://supermarketdash.streamlit.app/)
+
+Pipeline ETL e dashboard interativo para analisar receita por dia, filial, linha de produto, forma de pagamento e avaliação dos clientes, com filtro por mês.
+
+- **Palavras-chave:** `Business Intelligence` · `ETL` · `Data Visualization` · `KPIs` · `Dashboard Interativo` · `Análise de Vendas`
+- **Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 
 <br>
 
