@@ -107,7 +107,7 @@ Foco em **modelagem de domínio** e **integrações para faturamento automatizad
 
 ---
 
-#### 📚 [Gestão Biblioteca](https://github.com/guilhptg/gestao_biblioteca)
+#### [Gestão Biblioteca](https://github.com/guilhptg/gestao_biblioteca)
 > **Sistema de biblioteca acadêmica**
 
 Administração de **empréstimos** e **usuários** (alunos e professores), com interface server-rendered reativa.
@@ -120,7 +120,7 @@ Administração de **empréstimos** e **usuários** (alunos e professores), com 
 
 ### 📈 Engenharia de Dados & Analytics
 
-#### 🛒 [Olist E-commerce ETL](https://github.com/guilhptg/AnaliseFunilDeVendas)
+#### [Olist E-commerce ETL](https://github.com/guilhptg/AnaliseFunilDeVendas)
 > **Pipeline ETL e análise do funil de vendas**
 
 Extrai **CSVs multifonte**, transforma e converte para **Parquet** e carrega os dados para alimentar **dashboards interativos**.
@@ -130,7 +130,7 @@ Extrai **CSVs multifonte**, transforma e converte para **Parquet** e carrega os 
 
 ---
 
-#### 📑 [Contract Analytics Dashboard](https://github.com/guilhptg/contracts_management_dash)
+#### [Contract Analytics Dashboard](https://github.com/guilhptg/contracts_management_dash)
 > **Dashboard interativo de contratos e KPIs**
 
 Web app para **visualização dinâmica de contratos** e indicadores de negócio.
